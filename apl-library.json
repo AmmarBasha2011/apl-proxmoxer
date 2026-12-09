@@ -1,20 +1,20 @@
 {
-  "name": "proxmoxer",
-  "package": "proxmoxer",
-  "version": "1.0.0",
-  "title": "مكتبة proxmoxer — مكتبة proxmoxer للغة APL للغة APL",
-  "description": "مكتبة proxmoxer للغة APL. كلمات عربية للغة APL تلف حزمة proxmoxer.",
-  "entry": "proxmoxer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "proxmoxer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "proxmoxer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-proxmoxer"
+ "name": "proxmoxer",
+ "package": "proxmoxer",
+ "version": "1.0.0",
+ "title": "مكتبة proxmoxer للغة APL",
+ "description": "مكتبة proxmoxer للغة APL. كلمات عربية للغة APL تلف حزمة proxmoxer.",
+ "entry": "proxmoxer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "proxmoxer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "proxmoxer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-proxmoxer"
 }
